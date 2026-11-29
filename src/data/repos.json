@@ -2,7 +2,7 @@
   {
     "name": "pohuy",
     "description": "Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+",
-    "stars": 1482,
+    "stars": 1483,
     "language": "TypeScript",
     "homepage": null,
     "url": "https://github.com/smixs/pohuy",
@@ -12,7 +12,7 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 780,
+    "stars": 786,
     "language": null,
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
@@ -43,7 +43,7 @@
   {
     "name": "agent-second-brain",
     "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
-    "stars": 512,
+    "stars": 513,
     "language": "Python",
     "homepage": "https://t.me/aimastersme",
     "url": "https://github.com/smixs/agent-second-brain",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 325,
+    "stars": 327,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -569,13 +569,33 @@
     "topics": []
   },
   {
+    "name": "didox-skill",
+    "description": "CLI + agent skill for Didox.uz (Uzbekistan EDO): list documents, check signing status, look up companies by TIN, file drafts with PDF attachments. Built for AI agents. Дидокс · O'zbekiston elektron hujjat almashinuvi",
+    "stars": 3,
+    "language": "Python",
+    "homepage": null,
+    "url": "https://github.com/smixs/didox-skill",
+    "pushed": "2026-09-04T06:19:01Z",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "cli",
+      "didox",
+      "e-invoicing",
+      "edo",
+      "eimzo",
+      "python",
+      "uzbekistan"
+    ]
+  },
+  {
     "name": "smixs",
     "description": null,
     "stars": 3,
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-11-28T06:25:20Z",
+    "pushed": "2026-11-29T05:45:08Z",
     "topics": []
   },
   {
@@ -597,26 +617,6 @@
     "url": "https://github.com/smixs/agent-process",
     "pushed": "2026-06-09T13:43:03Z",
     "topics": []
-  },
-  {
-    "name": "didox-skill",
-    "description": "CLI + agent skill for Didox.uz (Uzbekistan EDO): list documents, check signing status, look up companies by TIN, file drafts with PDF attachments. Built for AI agents. Дидокс · O'zbekiston elektron hujjat almashinuvi",
-    "stars": 2,
-    "language": "Python",
-    "homepage": null,
-    "url": "https://github.com/smixs/didox-skill",
-    "pushed": "2026-09-04T06:19:01Z",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "cli",
-      "didox",
-      "e-invoicing",
-      "edo",
-      "eimzo",
-      "python",
-      "uzbekistan"
-    ]
   },
   {
     "name": "iva-plugins",
@@ -802,7 +802,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-11-27T12:33:03Z",
+    "pushed": "2026-11-28T11:54:00Z",
     "topics": [
       "astro",
       "personal-website",
