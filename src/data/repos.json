@@ -2,7 +2,7 @@
   {
     "name": "pohuy",
     "description": "Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+",
-    "stars": 1491,
+    "stars": 1493,
     "language": "TypeScript",
     "homepage": null,
     "url": "https://github.com/smixs/pohuy",
@@ -12,11 +12,11 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 829,
+    "stars": 832,
     "language": null,
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
-    "pushed": "2026-11-06T02:24:39Z",
+    "pushed": "2026-12-06T11:12:37Z",
     "topics": [
       "ai-image-generation",
       "ai-prompts",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 328,
+    "stars": 329,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -100,7 +100,7 @@
     "language": "TypeScript",
     "homepage": "https://iva-agent.com",
     "url": "https://github.com/smixs/iva-agent",
-    "pushed": "2026-12-02T06:42:35Z",
+    "pushed": "2026-12-06T01:10:16Z",
     "topics": [
       "agent",
       "ai-agent",
@@ -288,7 +288,7 @@
   {
     "name": "pi-durable-telegram",
     "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
-    "stars": 61,
+    "stars": 62,
     "language": "TypeScript",
     "homepage": "https://github.com/smixs/pi-durable-telegram#readme",
     "url": "https://github.com/smixs/pi-durable-telegram",
@@ -595,7 +595,7 @@
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-12-05T06:09:27Z",
+    "pushed": "2026-12-06T05:55:57Z",
     "topics": []
   },
   {
@@ -625,7 +625,7 @@
     "language": "TypeScript",
     "homepage": null,
     "url": "https://github.com/smixs/iva-plugins",
-    "pushed": "2026-12-02T02:37:28Z",
+    "pushed": "2026-12-05T19:14:26Z",
     "topics": [
       "agent-plugins",
       "iva",
@@ -814,7 +814,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-12-04T04:25:41Z",
+    "pushed": "2026-12-05T12:05:37Z",
     "topics": [
       "astro",
       "personal-website",
