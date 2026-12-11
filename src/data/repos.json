@@ -12,11 +12,11 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 873,
+    "stars": 887,
     "language": null,
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
-    "pushed": "2026-12-10T04:30:35Z",
+    "pushed": "2026-12-11T03:12:10Z",
     "topics": [
       "ai-image-generation",
       "ai-prompts",
@@ -43,7 +43,7 @@
   {
     "name": "agent-second-brain",
     "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
-    "stars": 522,
+    "stars": 523,
     "language": "Python",
     "homepage": "https://t.me/aimastersme",
     "url": "https://github.com/smixs/agent-second-brain",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 339,
+    "stars": 341,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -96,7 +96,7 @@
   {
     "name": "iva-agent",
     "description": "AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.",
-    "stars": 319,
+    "stars": 320,
     "language": "TypeScript",
     "homepage": "https://iva-agent.com",
     "url": "https://github.com/smixs/iva-agent",
@@ -158,7 +158,7 @@
   {
     "name": "skill-conductor",
     "description": "Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated judges, gated self-update loop, pressure testing, 10 authoring principles grounded in empirical research.",
-    "stars": 213,
+    "stars": 214,
     "language": "Python",
     "homepage": "https://t.me/aimastersme",
     "url": "https://github.com/smixs/skill-conductor",
@@ -185,7 +185,7 @@
   {
     "name": "osint-skill",
     "description": "OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile, career map, and confidence grades. 55+ Apify actors, 7 search APIs, swarm mode. Early Beta.",
-    "stars": 180,
+    "stars": 179,
     "language": "Shell",
     "homepage": "https://github.com/smixs/osint-skill#readme",
     "url": "https://github.com/smixs/osint-skill",
@@ -214,7 +214,7 @@
   {
     "name": "awesome-claude-output-styles",
     "description": "Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies",
-    "stars": 159,
+    "stars": 158,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/awesome-claude-output-styles",
@@ -288,7 +288,7 @@
   {
     "name": "pi-durable-telegram",
     "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
-    "stars": 63,
+    "stars": 64,
     "language": "TypeScript",
     "homepage": "https://github.com/smixs/pi-durable-telegram#readme",
     "url": "https://github.com/smixs/pi-durable-telegram",
@@ -319,11 +319,11 @@
   {
     "name": "visual-story",
     "description": "Visual storytelling skill for AI agents: scene films with a camera, interactive system maps, pitch decks with transitions and a PDF — checked frame by frame, shipped to a link",
-    "stars": 35,
-    "language": null,
+    "stars": 38,
+    "language": "Python",
     "homepage": "https://memory.iva-agent.com",
     "url": "https://github.com/smixs/visual-story",
-    "pushed": "2026-11-22T12:34:35Z",
+    "pushed": "2026-12-11T04:24:01Z",
     "topics": [
       "agent-skills",
       "claude-code",
@@ -506,7 +506,7 @@
   {
     "name": "yandex-taxi-skill",
     "description": "Yandex Taxi (Yandex Go) skill for AI agents: Iva, Claude Code, Codex. Price quote, ride order after your explicit yes, car tracking via browser on taxi.yandex.uz. Яндекс Такси для ИИ-агента: цена, заказ, Telegram. ",
-    "stars": 5,
+    "stars": 6,
     "language": "Shell",
     "homepage": null,
     "url": "https://github.com/smixs/yandex-taxi-skill",
@@ -595,7 +595,7 @@
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-12-10T13:07:23Z",
+    "pushed": "2026-12-11T13:47:37Z",
     "topics": []
   },
   {
@@ -681,6 +681,18 @@
     "topics": []
   },
   {
+    "name": "iva-antigravity",
+    "description": "Iva plugin connecting Gemini models via the official Google Antigravity ACP server (agy acp)",
+    "stars": 1,
+    "language": "TypeScript",
+    "homepage": null,
+    "url": "https://github.com/smixs/iva-antigravity",
+    "pushed": "2026-12-01T20:30:38Z",
+    "topics": [
+      "iva-plugin"
+    ]
+  },
+  {
     "name": "nanobot-claude",
     "description": null,
     "stars": 1,
@@ -734,18 +746,6 @@
     "url": "https://github.com/smixs/Eurotorg",
     "pushed": "2025-08-01T00:52:46Z",
     "topics": []
-  },
-  {
-    "name": "iva-antigravity",
-    "description": "Iva plugin connecting Gemini models via the official Google Antigravity ACP server (agy acp)",
-    "stars": 0,
-    "language": "TypeScript",
-    "homepage": null,
-    "url": "https://github.com/smixs/iva-antigravity",
-    "pushed": "2026-12-01T20:30:38Z",
-    "topics": [
-      "iva-plugin"
-    ]
   },
   {
     "name": "Latent_Research",
@@ -814,7 +814,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-12-09T16:53:26Z",
+    "pushed": "2026-12-10T18:23:51Z",
     "topics": [
       "astro",
       "personal-website",
