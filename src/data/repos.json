@@ -12,7 +12,7 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 971,
+    "stars": 981,
     "language": "Python",
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 362,
+    "stars": 364,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -100,7 +100,7 @@
     "language": "TypeScript",
     "homepage": "https://iva-agent.com",
     "url": "https://github.com/smixs/iva-agent",
-    "pushed": "2026-12-19T17:19:50Z",
+    "pushed": "2026-12-22T04:46:02Z",
     "topics": [
       "agent",
       "ai-agent",
@@ -214,7 +214,7 @@
   {
     "name": "awesome-claude-output-styles",
     "description": "Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies",
-    "stars": 160,
+    "stars": 162,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/awesome-claude-output-styles",
@@ -288,11 +288,11 @@
   {
     "name": "pi-durable-telegram",
     "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
-    "stars": 68,
+    "stars": 69,
     "language": "TypeScript",
     "homepage": "https://github.com/smixs/pi-durable-telegram#readme",
     "url": "https://github.com/smixs/pi-durable-telegram",
-    "pushed": "2026-12-10T05:28:11Z",
+    "pushed": "2026-12-22T04:25:12Z",
     "topics": [
       "ai-agent",
       "ai-assistant",
@@ -323,7 +323,7 @@
     "language": "Python",
     "homepage": "https://memory.iva-agent.com",
     "url": "https://github.com/smixs/visual-story",
-    "pushed": "2026-12-13T02:51:19Z",
+    "pushed": "2026-12-22T07:02:09Z",
     "topics": [
       "agent-skills",
       "claude-code",
@@ -484,19 +484,9 @@
     ]
   },
   {
-    "name": "claimp",
-    "description": "The waveform player for building DJ sets on macOS: spectral waveform, drag the real file into your DAW, on-device BPM and key",
-    "stars": 6,
-    "language": "Swift",
-    "homepage": "https://claimp.app",
-    "url": "https://github.com/smixs/claimp",
-    "pushed": "2026-10-01T09:18:20Z",
-    "topics": []
-  },
-  {
     "name": "context-layer",
     "description": "Agent skill that builds your context layer: one AGENTS.md as a map, a project map, a glossary of your terms and checks instead of rules. Claude Code, Codex, Cursor, Gemini CLI.",
-    "stars": 6,
+    "stars": 7,
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/context-layer",
@@ -509,6 +499,16 @@
       "context-engineering",
       "skills"
     ]
+  },
+  {
+    "name": "claimp",
+    "description": "The waveform player for building DJ sets on macOS: spectral waveform, drag the real file into your DAW, on-device BPM and key",
+    "stars": 6,
+    "language": "Swift",
+    "homepage": "https://claimp.app",
+    "url": "https://github.com/smixs/claimp",
+    "pushed": "2026-10-01T09:18:20Z",
+    "topics": []
   },
   {
     "name": "jevchik",
@@ -639,7 +639,7 @@
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-12-21T04:04:24Z",
+    "pushed": "2026-12-22T05:39:54Z",
     "topics": []
   },
   {
@@ -865,7 +865,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-12-20T09:28:33Z",
+    "pushed": "2026-12-21T10:43:50Z",
     "topics": [
       "astro",
       "personal-website",
