@@ -12,7 +12,7 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 981,
+    "stars": 999,
     "language": "Python",
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
@@ -43,7 +43,7 @@
   {
     "name": "agent-second-brain",
     "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
-    "stars": 541,
+    "stars": 543,
     "language": "Python",
     "homepage": "https://t.me/aimastersme",
     "url": "https://github.com/smixs/agent-second-brain",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 364,
+    "stars": 366,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -100,7 +100,7 @@
     "language": "TypeScript",
     "homepage": "https://iva-agent.com",
     "url": "https://github.com/smixs/iva-agent",
-    "pushed": "2026-12-22T04:46:02Z",
+    "pushed": "2026-12-22T13:59:12Z",
     "topics": [
       "agent",
       "ai-agent",
@@ -127,7 +127,7 @@
   {
     "name": "humanizer-ru",
     "description": "Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и проверяет, писала ли его нейросеть - канцелярит, штампы ChatGPT, артефакты копипаста | Russian AI-text humanizer & detector skill for coding agents",
-    "stars": 257,
+    "stars": 259,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/humanizer-ru",
@@ -319,7 +319,7 @@
   {
     "name": "visual-story",
     "description": "Visual storytelling skill for AI agents: motion films, interactive system maps, pitch decks, live keynotes and scroll stories. Checked frame by frame, shipped as a link.",
-    "stars": 40,
+    "stars": 41,
     "language": "Python",
     "homepage": "https://memory.iva-agent.com",
     "url": "https://github.com/smixs/visual-story",
@@ -458,6 +458,23 @@
     "topics": []
   },
   {
+    "name": "context-layer",
+    "description": "Agent skill that builds your context layer: one AGENTS.md as a map, a project map, a glossary of your terms and checks instead of rules. Claude Code, Codex, Cursor, Gemini CLI.",
+    "stars": 8,
+    "language": null,
+    "homepage": null,
+    "url": "https://github.com/smixs/context-layer",
+    "pushed": "2026-12-17T04:53:32Z",
+    "topics": [
+      "agents",
+      "agents-md",
+      "claude-code",
+      "codex",
+      "context-engineering",
+      "skills"
+    ]
+  },
+  {
     "name": "youtube-publisher",
     "description": "AI agent skill: tell Claude Code, Codex, Gemini or OpenClaw to upload your recording to YouTube — it downloads from Drive, transcribes, generates timestamps and metadata automatically.",
     "stars": 8,
@@ -481,23 +498,6 @@
       "whisper",
       "youtube",
       "youtube-upload"
-    ]
-  },
-  {
-    "name": "context-layer",
-    "description": "Agent skill that builds your context layer: one AGENTS.md as a map, a project map, a glossary of your terms and checks instead of rules. Claude Code, Codex, Cursor, Gemini CLI.",
-    "stars": 7,
-    "language": null,
-    "homepage": null,
-    "url": "https://github.com/smixs/context-layer",
-    "pushed": "2026-12-17T04:53:32Z",
-    "topics": [
-      "agents",
-      "agents-md",
-      "claude-code",
-      "codex",
-      "context-engineering",
-      "skills"
     ]
   },
   {
@@ -547,6 +547,33 @@
       "uzbekistan",
       "yandex-go",
       "yandex-taxi"
+    ]
+  },
+  {
+    "name": "dj-mix",
+    "description": "Spicetify extension: order any Spotify playlist like a DJ set. Harmonic mixing on the Camelot wheel, a two-wave energy arc, smooth BPM steps. Uses Spotify's own Mix keys, saves a new playlist.",
+    "stars": 4,
+    "language": "JavaScript",
+    "homepage": "https://github.com/smixs/dj-mix",
+    "url": "https://github.com/smixs/dj-mix",
+    "pushed": "2026-10-04T04:18:09Z",
+    "topics": [
+      "bpm",
+      "camelot",
+      "camelot-wheel",
+      "dj",
+      "dj-mix",
+      "dj-tools",
+      "energy",
+      "harmonic-mixing",
+      "music-key",
+      "playlist",
+      "playlist-sorter",
+      "sorting",
+      "spicetify",
+      "spicetify-extensions",
+      "spotify",
+      "spotify-playlist"
     ]
   },
   {
@@ -606,40 +633,13 @@
     ]
   },
   {
-    "name": "dj-mix",
-    "description": "Spicetify extension: order any Spotify playlist like a DJ set. Harmonic mixing on the Camelot wheel, a two-wave energy arc, smooth BPM steps. Uses Spotify's own Mix keys, saves a new playlist.",
-    "stars": 3,
-    "language": "JavaScript",
-    "homepage": "https://github.com/smixs/dj-mix",
-    "url": "https://github.com/smixs/dj-mix",
-    "pushed": "2026-10-04T04:18:09Z",
-    "topics": [
-      "bpm",
-      "camelot",
-      "camelot-wheel",
-      "dj",
-      "dj-mix",
-      "dj-tools",
-      "energy",
-      "harmonic-mixing",
-      "music-key",
-      "playlist",
-      "playlist-sorter",
-      "sorting",
-      "spicetify",
-      "spicetify-extensions",
-      "spotify",
-      "spotify-playlist"
-    ]
-  },
-  {
     "name": "smixs",
     "description": null,
     "stars": 3,
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-12-22T05:39:54Z",
+    "pushed": "2026-12-23T04:52:59Z",
     "topics": []
   },
   {
@@ -865,7 +865,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-12-21T10:43:50Z",
+    "pushed": "2026-12-22T10:22:25Z",
     "topics": [
       "astro",
       "personal-website",
