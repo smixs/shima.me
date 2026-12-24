@@ -12,7 +12,7 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 999,
+    "stars": 1012,
     "language": "Python",
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 366,
+    "stars": 367,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -127,7 +127,7 @@
   {
     "name": "humanizer-ru",
     "description": "Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и проверяет, писала ли его нейросеть - канцелярит, штампы ChatGPT, артефакты копипаста | Russian AI-text humanizer & detector skill for coding agents",
-    "stars": 259,
+    "stars": 263,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/humanizer-ru",
@@ -185,7 +185,7 @@
   {
     "name": "osint-skill",
     "description": "OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile, career map, and confidence grades. 55+ Apify actors, 7 search APIs, swarm mode. Early Beta.",
-    "stars": 184,
+    "stars": 185,
     "language": "Shell",
     "homepage": "https://github.com/smixs/osint-skill#readme",
     "url": "https://github.com/smixs/osint-skill",
@@ -319,7 +319,7 @@
   {
     "name": "visual-story",
     "description": "Visual storytelling skill for AI agents: motion films, interactive system maps, pitch decks, live keynotes and scroll stories. Checked frame by frame, shipped as a link.",
-    "stars": 41,
+    "stars": 43,
     "language": "Python",
     "homepage": "https://memory.iva-agent.com",
     "url": "https://github.com/smixs/visual-story",
@@ -448,19 +448,9 @@
     ]
   },
   {
-    "name": "d-buddy",
-    "description": "Transctiption Telegram Bot",
-    "stars": 9,
-    "language": "Python",
-    "homepage": null,
-    "url": "https://github.com/smixs/d-buddy",
-    "pushed": "2026-07-26T04:02:06Z",
-    "topics": []
-  },
-  {
     "name": "context-layer",
     "description": "Agent skill that builds your context layer: one AGENTS.md as a map, a project map, a glossary of your terms and checks instead of rules. Claude Code, Codex, Cursor, Gemini CLI.",
-    "stars": 8,
+    "stars": 10,
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/context-layer",
@@ -473,6 +463,16 @@
       "context-engineering",
       "skills"
     ]
+  },
+  {
+    "name": "d-buddy",
+    "description": "Transctiption Telegram Bot",
+    "stars": 9,
+    "language": "Python",
+    "homepage": null,
+    "url": "https://github.com/smixs/d-buddy",
+    "pushed": "2026-07-26T04:02:06Z",
+    "topics": []
   },
   {
     "name": "youtube-publisher",
@@ -550,6 +550,26 @@
     ]
   },
   {
+    "name": "didox-skill",
+    "description": "CLI + agent skill for Didox.uz (Uzbekistan EDO): list documents, check signing status, look up companies by TIN, file drafts with PDF attachments. Built for AI agents. Дидокс · O'zbekiston elektron hujjat almashinuvi",
+    "stars": 4,
+    "language": "Python",
+    "homepage": null,
+    "url": "https://github.com/smixs/didox-skill",
+    "pushed": "2026-09-04T06:19:01Z",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "cli",
+      "didox",
+      "e-invoicing",
+      "edo",
+      "eimzo",
+      "python",
+      "uzbekistan"
+    ]
+  },
+  {
     "name": "dj-mix",
     "description": "Spicetify extension: order any Spotify playlist like a DJ set. Harmonic mixing on the Camelot wheel, a two-wave energy arc, smooth BPM steps. Uses Spotify's own Mix keys, saves a new playlist.",
     "stars": 4,
@@ -613,33 +633,13 @@
     "topics": []
   },
   {
-    "name": "didox-skill",
-    "description": "CLI + agent skill for Didox.uz (Uzbekistan EDO): list documents, check signing status, look up companies by TIN, file drafts with PDF attachments. Built for AI agents. Дидокс · O'zbekiston elektron hujjat almashinuvi",
-    "stars": 3,
-    "language": "Python",
-    "homepage": null,
-    "url": "https://github.com/smixs/didox-skill",
-    "pushed": "2026-09-04T06:19:01Z",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "cli",
-      "didox",
-      "e-invoicing",
-      "edo",
-      "eimzo",
-      "python",
-      "uzbekistan"
-    ]
-  },
-  {
     "name": "smixs",
     "description": null,
     "stars": 3,
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-12-23T04:52:59Z",
+    "pushed": "2026-12-24T04:57:58Z",
     "topics": []
   },
   {
@@ -865,7 +865,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-12-22T10:22:25Z",
+    "pushed": "2026-12-23T10:14:24Z",
     "topics": [
       "astro",
       "personal-website",
