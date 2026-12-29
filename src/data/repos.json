@@ -2,7 +2,7 @@
   {
     "name": "pohuy",
     "description": "Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+",
-    "stars": 1525,
+    "stars": 1526,
     "language": "TypeScript",
     "homepage": null,
     "url": "https://github.com/smixs/pohuy",
@@ -12,7 +12,7 @@
   {
     "name": "visual-skills",
     "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
-    "stars": 1053,
+    "stars": 1068,
     "language": "Python",
     "homepage": "https://github.com/smixs/visual-skills",
     "url": "https://github.com/smixs/visual-skills",
@@ -43,7 +43,7 @@
   {
     "name": "agent-second-brain",
     "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
-    "stars": 547,
+    "stars": 548,
     "language": "Python",
     "homepage": "https://t.me/aimastersme",
     "url": "https://github.com/smixs/agent-second-brain",
@@ -70,7 +70,7 @@
   {
     "name": "creative-director-skill",
     "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-    "stars": 375,
+    "stars": 376,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/creative-director-skill",
@@ -158,7 +158,7 @@
   {
     "name": "skill-conductor",
     "description": "Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated judges, gated self-update loop, pressure testing, 10 authoring principles grounded in empirical research.",
-    "stars": 231,
+    "stars": 232,
     "language": "Python",
     "homepage": "https://t.me/aimastersme",
     "url": "https://github.com/smixs/skill-conductor",
@@ -185,7 +185,7 @@
   {
     "name": "osint-skill",
     "description": "OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile, career map, and confidence grades. 55+ Apify actors, 7 search APIs, swarm mode. Early Beta.",
-    "stars": 185,
+    "stars": 186,
     "language": "Shell",
     "homepage": "https://github.com/smixs/osint-skill#readme",
     "url": "https://github.com/smixs/osint-skill",
@@ -214,7 +214,7 @@
   {
     "name": "awesome-claude-output-styles",
     "description": "Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies",
-    "stars": 165,
+    "stars": 166,
     "language": "Python",
     "homepage": null,
     "url": "https://github.com/smixs/awesome-claude-output-styles",
@@ -288,7 +288,7 @@
   {
     "name": "pi-durable-telegram",
     "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
-    "stars": 69,
+    "stars": 72,
     "language": "TypeScript",
     "homepage": "https://github.com/smixs/pi-durable-telegram#readme",
     "url": "https://github.com/smixs/pi-durable-telegram",
@@ -319,7 +319,7 @@
   {
     "name": "visual-story",
     "description": "Visual storytelling skill for AI agents: motion films, interactive system maps, pitch decks, live keynotes and scroll stories. Checked frame by frame, shipped as a link.",
-    "stars": 44,
+    "stars": 45,
     "language": "Python",
     "homepage": "https://memory.iva-agent.com",
     "url": "https://github.com/smixs/visual-story",
@@ -335,6 +335,37 @@
       "motion-design",
       "pitch-deck",
       "svg-animation"
+    ]
+  },
+  {
+    "name": "fabrika",
+    "description": "Fabrika is a Dark Factory: a trust system for coding agents. Runbooks, skills and hooks: agents write the code and prove that it works. Works everywhere: Claude Code, Codex, bb, Orca, Herdr, Rex. Where to start: say \"fabrika\" to your agent.",
+    "stars": 31,
+    "language": "Python",
+    "homepage": null,
+    "url": "https://github.com/smixs/fabrika",
+    "pushed": "2026-12-29T05:53:03Z",
+    "topics": [
+      "agent-harness",
+      "agent-skills",
+      "agentic-coding",
+      "ai-agents",
+      "ai-sdlc",
+      "autonomous-agents",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "codex",
+      "coding-agents",
+      "dark-factory",
+      "hooks",
+      "multi-agent",
+      "mutation-testing",
+      "runbooks",
+      "software-factory",
+      "tla-plus",
+      "trust",
+      "vibe-coding"
     ]
   },
   {
@@ -465,6 +496,37 @@
     ]
   },
   {
+    "name": "sezish-desktop",
+    "description": "Open-source voice typing and meeting transcription for Mac and Windows. Offline speech-to-text for Uzbek, Russian, Kazakh, Kyrgyz and English: hold a key, speak, get text. Голосовой ввод и расшифровка встреч.",
+    "stars": 10,
+    "language": "Swift",
+    "homepage": "https://sezi.sh",
+    "url": "https://github.com/smixs/sezish-desktop",
+    "pushed": "2026-12-28T23:42:36Z",
+    "topics": [
+      "asr",
+      "dictation",
+      "kazakh",
+      "local-first",
+      "macos",
+      "meeting-transcription",
+      "offline",
+      "onnxruntime",
+      "privacy",
+      "russian",
+      "rust",
+      "speech-recognition",
+      "speech-to-text",
+      "swift",
+      "swiftui",
+      "tauri",
+      "transcription",
+      "uzbek",
+      "voice-typing",
+      "windows"
+    ]
+  },
+  {
     "name": "d-buddy",
     "description": "Transctiption Telegram Bot",
     "stars": 9,
@@ -519,37 +581,6 @@
     "url": "https://github.com/smixs/jevchik",
     "pushed": "2026-11-24T08:27:46Z",
     "topics": []
-  },
-  {
-    "name": "sezish-desktop",
-    "description": "Open-source voice typing and meeting transcription for Mac and Windows. Offline speech-to-text for Uzbek, Russian, Kazakh, Kyrgyz and English: hold a key, speak, get text. Голосовой ввод и расшифровка встреч.",
-    "stars": 6,
-    "language": "Swift",
-    "homepage": "https://sezi.sh",
-    "url": "https://github.com/smixs/sezish-desktop",
-    "pushed": "2026-12-28T08:43:06Z",
-    "topics": [
-      "asr",
-      "dictation",
-      "kazakh",
-      "local-first",
-      "macos",
-      "meeting-transcription",
-      "offline",
-      "onnxruntime",
-      "privacy",
-      "russian",
-      "rust",
-      "speech-recognition",
-      "speech-to-text",
-      "swift",
-      "swiftui",
-      "tauri",
-      "transcription",
-      "uzbek",
-      "voice-typing",
-      "windows"
-    ]
   },
   {
     "name": "yandex-taxi-skill",
@@ -670,7 +701,7 @@
     "language": null,
     "homepage": null,
     "url": "https://github.com/smixs/smixs",
-    "pushed": "2026-12-28T04:53:53Z",
+    "pushed": "2026-12-29T05:59:31Z",
     "topics": []
   },
   {
@@ -886,7 +917,7 @@
     "language": "Astro",
     "homepage": "https://www.shima.me",
     "url": "https://github.com/smixs/shima.me",
-    "pushed": "2026-12-27T10:24:34Z",
+    "pushed": "2026-12-28T11:41:04Z",
     "topics": [
       "astro",
       "personal-website",
